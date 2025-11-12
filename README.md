@@ -1,4 +1,4 @@
-echo "# Postal Code Finder
+echo "# City finder by postal code"
 
 A simple Python script that takes a postal code and fetches city, district, and state details using the Government of India API.
 
